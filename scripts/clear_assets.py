@@ -3,7 +3,7 @@
 Clear all asset data from the database.
 Usage: cd backend && python ../scripts/clear_assets.py
 Requires: backend directory, activated venv.
-
+  
 Cleans: assets, asset_ports, asset_apps, asset_cost_items,
         asset_dept_assignments, asset_relations.
 Preserves: scan_snapshot_items (sets matched_asset_id to NULL),
